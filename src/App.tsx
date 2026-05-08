@@ -3,10 +3,10 @@ import { BrowserRouter, Routes, Route, Navigate } from "react-router-dom";
 
 // Layout & Pages
 import AuthLayout from "./components/layouts/authLayout";
-import Login from "./pages/login";
-import Register from "./pages/register";
-import ForgotPassword from "./pages/forgotpassword";
-import ResetPassword from "./pages/resetpassword";
+import Login from "./pages/auth/login";
+import Register from "./pages/auth/register";
+import ForgotPassword from "./pages/auth/forgotpassword";
+import ResetPassword from "./pages/auth/resetpassword";
 import Welcome from "./pages/welcome";
 import AddLink from "./pages/addlink";
 import Dashboard from "./pages/dashboard";
@@ -26,6 +26,7 @@ const App: React.FC = () => {
           <Route path="/dashboard" element={<Dashboard />} />
           <Route path="/add-link" element={<AddLink />} />
           <Route path="/preview" element={<Preview />} />
+          <Route path="/:username" element={<Preview />} />
         </Route>
       </Routes>
     </BrowserRouter>

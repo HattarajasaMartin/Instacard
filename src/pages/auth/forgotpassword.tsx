@@ -1,7 +1,7 @@
 import React from "react";
 import { Link, useNavigate } from "react-router-dom";
-import Logo from "../components/Logo";
-import { MailIcon, ArrowRightIcon } from "../components/Icons";
+import Logo from "../../components/Logo";
+import { MailIcon, ArrowRightIcon } from "../../components/Icons";
 
 const ForgotPassword: React.FC = () => {
   const navigate = useNavigate();
